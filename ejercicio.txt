@@ -1,0 +1,5 @@
+- Preguntarle a la IA 20 preguntas con 4 respuestas que una sea la correcta en un .csv
+- El jugador se registra con un nombre, en caso de que el jugador introduzca el mismo nombre el resultado se quedará guardado
+- Al final de la partida se mostrará sus aciertos y sus errores
+- Al introducir ranking en el nombre se mostrará todos los aciertos y errores de los jugadores registrados
+- En caso de que un jugador introduzca el mismo nombre, y ya se haya pasado su partida, se le avisará que se reiniciará su progreso

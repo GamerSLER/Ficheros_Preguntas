@@ -1,0 +1,21 @@
+id,Pregunta,rpta a,rpta b,rpta c,rpta d,Respuesta correcta
+1,Con que material se hace una mesa de crafteo?,Hierro,Madera,Piedra,Oro,Madera
+2,Cuantos bloques de madera hacen falta para una mesa de crafteo?,2,3,4,1,4
+3,Cual es el material principal para hacer antorchas?,Hierro,Redstone,Carbon,Oro,Carbon
+4,Que mob explota al acercarse al jugador?,Zombie,Creeper,Esqueleto,Araña,Creeper
+5,Cual es el jefe final del juego?,Wither,Dragon del End,Guardián antiguo,Herobrine,Dragon del End
+6,En que dimension vive el Dragon?,Nether,Overworld,End,Cueva,End
+7,Que herramienta se usa para picar piedra?,Hacha,Pico,Pala,Espada,Pico
+8,Que mineral sirve para hacer armaduras fuertes?,Carbon,Oro,Diamante,Cobre,Diamante
+9,Cuantos corazones tiene el jugador al empezar?,5,10,15,20,10
+10,Que comida regenera mas hambre basica?,Manzana,Pan,Carne cocinada,Zanahoria,Carne cocinada
+11,Que bloque se necesita para ir al Nether?,Piedra,Madera,Obsidiana,Arena,Obsidiana
+12,Cuantos ojos de ender minimo se necesitan?,5,8,12,16,12
+13,Que mob deja huesos?,Zombie,Esqueleto,Creeper,Aldeano,Esqueleto
+14,Que herramienta se usa para romper tierra rapido?,Pico,Hacha,Pala,Espada,Pala
+15,Que material se usa para hacer un cofre?,Hierro,Piedra,Madera,Oro,Madera
+16,Que mob comercia con el jugador?,Aldeano,Esqueleto,Enderman,Creeper,Aldeano
+17,Que objeto se usa para encantar?,Mesa de crafteo,Mesa de encantamientos,Yunque,Cofre,Mesa de encantamientos
+18,Que material se necesita para libros encantados?,Papel,Cuero,Libro,Tinta,Libro
+19,Que mob aparece de noche normalmente?,Aldeano,Vaca,Zombie,Pez,Zombie
+20,Que pasa si caes al vacio en el End?,Teletransporte,Muerte,Respawn en el Nether,Nada,Muerte
